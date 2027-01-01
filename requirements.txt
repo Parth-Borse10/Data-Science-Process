@@ -11,7 +11,7 @@ openpyxl
 
 # JSON and SQLite: no extra install needed
 
-# APIs and web scraping: remove the # when you start
+# APIs and web scraping: 
 # requests
 # beautifulsoup4
 # lxml

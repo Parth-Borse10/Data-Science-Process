@@ -1,6 +1,17 @@
+# Core: used across notebooks
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
 jupyter
+
+# Excel loading (DS_Excel)
+openpyxl
+
+# JSON and SQLite: no extra install needed
+
+# APIs and web scraping: remove the # when you start
+# requests
+# beautifulsoup4
+# lxml

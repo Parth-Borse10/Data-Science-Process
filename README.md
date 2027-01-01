@@ -1,7 +1,12 @@
 # Data Science Process
 Hands-on practice of the data science process in Jupyter Notebook.
 
-## Contents
-- `DS_CSV.ipynb`: loading CSV and TSV files with pandas
-- `DS_Excel.ipynb`: loading Excel files with pandas
-- `data/`: datasets used
+## Notebooks
+| Notebook | Topic | Extra library |
+|---|---|---|
+| `DS_CSV.ipynb` | CSV and TSV loading | none |
+| `DS_Excel.ipynb` | Excel loading | openpyxl |
+
+## Setup
+Install everything with `pip install -r requirements.txt`.
+Datasets are in `data/`.
